@@ -1,7 +1,6 @@
-## Automated Builds
+## Overview
 
 [![CircleCI](https://dl.circleci.com/insights-snapshot/gh/RackManage/agent/main/build_and_release/badge.svg?window=30d)](https://app.circleci.com/insights/github/RackManage/agent?branches=main&workflows=build_and_release&reporting-window=last-30-days&insights-snapshot=true)
-
 
 The agent is built and distributed automatically through CircleCI. The build process is defined in the `.circleci/config.yml` file and is triggered by pushing tags to the repository. Pushing tags will trigger builds to the `stable` release channel.
 
@@ -16,6 +15,8 @@ Documentation should also be updated with each release to reflect changes in the
 ```bash
 yarn run version
 ```
+
+## Prerequisites
 
 The build process relies on the following environment variables:
 
