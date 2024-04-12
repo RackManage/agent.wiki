@@ -1,3 +1,4 @@
+## Overview
 To test IPMI without connecting to a real device, you can use the [`ipmi-simulator`](https://github.com/vapor-ware/ipmi-simulator) docker image.
 
 To run the simulator, use the following command:
