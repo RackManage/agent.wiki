@@ -1,3 +1,5 @@
+## Overview
+
 This agent is designed to run as a service in both user and system contexts (on login and on boot) for Linux, Windows, and MacOS, using systemd, launchd, and the Windows Service Manager, respectively. The service is configured to run the agent in the background and restart it if it crashes.
 
 The `src/service` directory contains a subdirectory for each operating system that contains the necessary files to install the service. 
