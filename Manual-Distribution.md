@@ -1,11 +1,9 @@
 ## Distributing the Agent
-
 To enable automatic updates, the agent must be distributed through an S3 storage service. This is handled automatically through `oclif` and is configured in the `package.json` file under the `oclif.s3` key.
 
 Rack Manage uses Cloudflare R2 rather than AWS S3 for distribution. While `oclif` supports non-AWS S3 storage, there is some additional configuration required to use it.
 
 ### Cloudflare R2 Configuration
-
 The Rack Manage Agent R2 server is configured to use the `rmagent` bucket on the `agent.rackmanage.io` domain. This domain is registered in the Rack Manage Subdomain Router and is excluded in the banned names list of the cloud functions repository.
 
 First, you must set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` environment variables to the Cloudflare R2 credentials. You must also set the `AWS_ENDPOINT_URL_S3` variable to the Cloudflare R2 endpoint.
@@ -16,6 +14,7 @@ export AWS_SECRET_ACCESS_KEY=<SECRET_ACCESS_KEY>
 export AWS_ENDPOINT_URL_S3=https://<ACCOUNT_ID>.r2.cloudflarestorage.com
 ```
 
+### Uploading Builds
 Once these environment variables are set, you can upload the agent to Cloudflare R2 by running the following command:
 
 ```bash
