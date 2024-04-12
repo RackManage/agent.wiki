@@ -48,7 +48,7 @@ Signing with the Certum certificate cannot be performed via `oclif` and must be 
 signtool sign /n "Carter Roeser" /fd SHA256 /tr http://time.certum.pl /td sha256 /v <path-to-installer>
 ```
 
-## Building Debian Packages
+### Building Debian Packages
 
 To build Debian packages, first, set the `RMAGENT_DEB_KEY` environment variable to the GPG key ID to sign the package with. Then run the following command:
 
