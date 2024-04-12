@@ -1,3 +1,15 @@
+## Cloudflare R2 Configuration
+
+Before running the deletion script, you must set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` environment variables to the Cloudflare R2 credentials. You must also set the `AWS_ENDPOINT_URL_S3` variable to the Cloudflare R2 endpoint.
+
+```bash
+export AWS_ACCESS_KEY_ID=<READ_WRITE_ACCESS_KEY>
+export AWS_SECRET_ACCESS_KEY=<SECRET_ACCESS_KEY>
+export AWS_ENDPOINT_URL_S3=https://<ACCOUNT_ID>.r2.cloudflarestorage.com
+```
+
+## Delete Versions
+
 `oclif` does not provide any built in method to delete old versions from S3 storage. To remove previous versions from the update server, use the following command:
 
 ```bash
