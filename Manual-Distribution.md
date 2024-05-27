@@ -43,7 +43,7 @@ To work around this, you can manually upload the Debian package to Cloudflare R2
 aws s3 cp dist/deb s3://rmagent/apt --recursive 
 ```
 
-In order to handle the cases where Debian attempts to download the package from the `./` directory, a redirect is setup in the Rack Manage Subdomain Router to redirect requests from `https://agent.rackmanage.io/apt/./` to `https://agent.rackmanage.io/apt/`. Note that the apt reposity does not support release channels and only the latest version is available.
+In order to handle the cases where Debian attempts to download the package from the `./` directory, a redirect is setup in the Rack Manage Subdomain Router to redirect requests from `https://agent.rackmanage.io/apt/./` to `https://agent.rackmanage.io/apt/`. Note that the apt repository does not support release channels and only the latest version is available.
 
 The Debian repository also includes two additional files, `Release.key` and `install.sh` which are used to add the GPG key to the system, and automate the installation of the package. `install.sh` is located in the `scripts` directory, while `Release.key` is not stored in the repository. Both files are automatically uploaded / generated during the CircleCI build process.
 
